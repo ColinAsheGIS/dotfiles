@@ -1,5 +1,13 @@
 # Install process
 
+# Stow stuff
+
+```
+mkdir ~/.config
+cd ~/dotfiles
+stow .
+```
+
 ## Prereqs
 
 | Install arch + basic packages (base-devel, vim, grub)

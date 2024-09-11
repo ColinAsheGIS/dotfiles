@@ -1,0 +1,7 @@
+#compdef tex_utils
+
+_tex_utils_completion() {
+  eval $(env _TYPER_COMPLETE_ARGS="${words[1,$CURRENT]}" _TEX_UTILS_COMPLETE=complete_zsh tex_utils)
+}
+
+compdef _tex_utils_completion tex_utils

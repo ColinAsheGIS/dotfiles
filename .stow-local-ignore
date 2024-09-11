@@ -1,0 +1,9 @@
+# Ignore git dir
+.git
+# Ignore this file
+.stow-local-ignore
+# Ignore install scripts for now
+install.sh
+ubuntu_install.sh
+# Ignore readme
+README.md
