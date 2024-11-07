@@ -2,7 +2,7 @@
 
 # Install nix
 # Get access to git without popups and nonsense
-xcode-select --install
+echo xcode-select --install | sh
 
 curl -L https://nixos.org/nix/install | sh
 
