@@ -87,7 +87,6 @@ export BAT_THEME='1337'
 # and use bat for man pages
 # export MANPAGER=bat
 
-[ -f "/Users/colin/.ghcup/env" ] && . "/Users/colin/.ghcup/env" # ghcup-env
 
 export EDITOR='nvim'
 
@@ -109,4 +108,7 @@ alias mtga="open /Users/Shared/Epic\ Games/MagicTheGathering/MTGA.app --args -sc
 fpath+=~/.zfunc; autoload -Uz compinit; compinit
 
 # Turn on if ur scripts r 2 slow -- this helps me grep easier
-export PYTHONDONTWRITEBYTECODE=1
+# export PYTHONDONTWRITEBYTECODE=1
+export YAZI_CONFIG_HOME=~/.config/yazi
+
+[ -f "/Users/colin/.ghcup/env" ] && . "/Users/colin/.ghcup/env" # ghcup-env
