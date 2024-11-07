@@ -1,1 +1,7 @@
-.zsh/.zsh_history
+.zsh/*
+!.zsh/.zfunc
+!.zsh/.zprofile
+!.zsh/.zsh_functions
+!.zsh/.zshrc
+!.zsh/profiles
+
