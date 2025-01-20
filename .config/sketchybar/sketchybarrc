@@ -44,6 +44,22 @@ done
 # SPACE_ICONS=("一" "二" "三" "四" "五" "六" "七" "八" "九" "十")
 # SPACES=()
 
+############## Events ###############
+sketchybar --add event aerospace_workspace_change
+
+for sid in $(aerospace list-workspaces --all); do
+    sketchybar --add item space.$sid left \
+        --subscribe space.$sid aerospace_workspace_change \
+        --set space.$sid \
+        background.color=0x44ffffff \
+        background.corner_radius=5 \
+        background.height=20 \
+        background.drawing=off \
+        label="$sid" \
+        click_script="aerospace workspace $sid" \
+        script="$CONFIG_DIR/plugins/aerospace.sh $sid"
+done
+
 ############## ITEM DEFAULTS ###############
 sketchybar --default label.padding_left=6 \
       label.padding_right=6 \
@@ -124,6 +140,7 @@ sketchybar --add item volume_icon right \
       icon.color=0xff121219 \
       label.drawing=off \
       background.color=0xffC6A0F6
+
 
 sketchybar --update
 echo "sketchybar configuration loaded..."
