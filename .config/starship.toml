@@ -13,10 +13,14 @@ success_symbol = '[➜](bold green)' # The 'success_symbol' segment is being set
 disabled = false
 
 [gcloud]
-disabled = true
+disabled = false
+format = ' [$symbol$project](%style)'
 
 [localip]
 ssh_only = false
+disabled = false
+
+[time]
 disabled = false
 
 [palettes.catppuccin_mocha]
