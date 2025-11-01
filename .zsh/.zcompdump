@@ -1,7 +1,6 @@
-#files: 1977	version: 5.9
+#files: 1974	version: 5.9
 
 _comps=(
-''\''brew' '_brew_services'
 '-' '_precommand'
 '-array-value-' '_value'
 '-assign-parameter-' '_assign'
@@ -114,7 +113,6 @@ _comps=(
 'add-zle-hook-widget' '_add-zle-hook-widget'
 'add-zsh-hook' '_add-zsh-hook'
 'admin' '_sccs'
-'alacritty' '_alacritty'
 'ali' '_mh'
 'alias' '_alias'
 'amaya' '_webbrowser'
@@ -151,6 +149,7 @@ _comps=(
 'apt-show-versions' '_apt-show-versions'
 'aptitude' '_aptitude'
 'apvlv' '_pdf'
+'arduino-cli' '_arduino-cli'
 'arduino-ctags' '_ctags'
 'arecord' '_alsa-utils'
 'arena' '_webbrowser'
@@ -202,8 +201,8 @@ _comps=(
 'bpython3' '_bpython'
 'bpython3-gtk' '_bpython'
 'bpython3-urwid' '_bpython'
+'bq' '_bash_complete -o default -F _bq_completer'
 'brctl' '_brctl'
-'brew' '_brew'
 'bsdconfig' '_bsdconfig'
 'bsdgrep' '_grep'
 'bsdinstall' '_bsdinstall'
@@ -257,7 +256,6 @@ _comps=(
 'chdir' '_cd'
 'chflags' '_chflags'
 'chfn' '_users'
-'chg' '_hg'
 'chgrp' '_chown'
 'chimera' '_webbrowser'
 'chkconfig' '_chkconfig'
@@ -367,7 +365,6 @@ _comps=(
 'declare' '_typeset'
 'defaults' '_defaults'
 'delta' '_sccs'
-'deno' '_deno'
 'designate' '_openstack'
 'devtodo' '_devtodo'
 'df' '_df'
@@ -480,7 +477,7 @@ _comps=(
 'fc' '_fc'
 'fc-list' '_xft_fonts'
 'fc-match' '_xft_fonts'
-'fd' '_fd'
+'fed-cli' '_fed_cli_completion'
 'feh' '_feh'
 'fetch' '_fetch'
 'fetchmail' '_fetchmail'
@@ -553,6 +550,7 @@ _comps=(
 'gchown' '_chown'
 'gchroot' '_chroot'
 'gcksum' '_cksum'
+'gcloud' '_bash_complete -o nospace -o default -F _python_argcomplete'
 'gcmp' '_cmp'
 'gcomm' '_comm'
 'gcore' '_gcore'
@@ -616,7 +614,6 @@ _comps=(
 'gln' '_ln'
 'global' '_global'
 'glocate' '_locate'
-'glow' '_glow'
 'gls' '_ls'
 'gm' '_graphicsmagick'
 'gmake' '_make'
@@ -694,6 +691,7 @@ _comps=(
 'gstrings' '_strings'
 'gstty' '_stty'
 'gsum' '_cksum'
+'gsutil' '_bash_complete -o nospace -F _python_argcomplete'
 'gtac' '_tac'
 'gtail' '_tail'
 'gtar' '_tar'
@@ -752,7 +750,6 @@ _comps=(
 'heat' '_openstack'
 'help' '_sccs'
 'hexdump' '_hexdump'
-'hg' '_hg'
 'hilite' '_precommand'
 'histed' '_zed'
 'history' '_fc'
@@ -1015,9 +1012,9 @@ _comps=(
 'murano' '_openstack'
 'mush' '_mail'
 'mutt' '_mutt'
-'mux' '_tmuxinator'
 'mv' '_mv'
 'mvim' '_vim'
+'mw' '_mutt-wizard.zsh'
 'mx' '_hosts'
 'mysql' '_mysql_utils'
 'mysqladmin' '_mysql_utils'
@@ -1085,6 +1082,7 @@ _comps=(
 'ntalk' '_other_accounts'
 'numfmt' '_numfmt'
 'nvim' '_vim'
+'nvm' '_bash_complete -o default -F __nvm'
 'nvram' '_nvram'
 'objdump' '_objdump'
 'od' '_od'
@@ -1098,7 +1096,6 @@ _comps=(
 'oksh' '_sh'
 'okular' '_okular'
 'omz' '_omz'
-'op' '_op'
 'open' '_open'
 'openstack' '_openstack'
 'opera' '_webbrowser'
@@ -1107,6 +1104,8 @@ _comps=(
 'opusdec' '_opustools'
 'opusenc' '_opustools'
 'opusinfo' '_opustools'
+'orb' '_orb'
+'orbctl' '_orbctl'
 'osascript' '_osascript'
 'osc' '_osc'
 'otool' '_otool'
@@ -1167,6 +1166,7 @@ _comps=(
 'pinfo' '_texinfo'
 'ping' '_ping'
 'ping6' '_ping'
+'pio' '_pio_completion'
 'pipx' '_pipx'
 'piuparts' '_piuparts'
 'pkg' '_pkg5'
@@ -1367,7 +1367,6 @@ _comps=(
 'seq' '_seq'
 'serialver' '_java'
 'service' '_service'
-'services'\''' '_brew_services'
 'set' '_set'
 'setfacl' '_setfacl'
 'setfacl.exe' '_setfacl'
@@ -1424,7 +1423,6 @@ _comps=(
 'spamassassin' '_spamassassin'
 'split' '_split'
 'splitdiff' '_patchutils'
-'sqlc' '_sqlc'
 'sqlite' '_sqlite'
 'sqlite3' '_sqlite'
 'sqsh' '_sqsh'
@@ -1501,6 +1499,7 @@ _comps=(
 'tee' '_tee'
 'telnet' '_telnet'
 'tex' '_tex'
+'texdoc' '_texdoc'
 'texi2any' '_texinfo'
 'texi2dvi' '_texinfo'
 'texi2pdf' '_texinfo'
@@ -1517,7 +1516,6 @@ _comps=(
 'tla' '_tla'
 'tload' '_tload'
 'tmux' '_tmux'
-'tmuxinator' '_tmuxinator'
 'todo' '_devtodo'
 'todo.sh' '_todo.sh'
 'toilet' '_toilet'
@@ -1609,6 +1607,7 @@ _comps=(
 'useradd' '_user_admin'
 'userdel' '_users'
 'usermod' '_user_admin'
+'uv' '_uv'
 'vacuumdb' '_postgresql'
 'val' '_sccs'
 'valgrind' '_valgrind'
@@ -1906,14 +1905,13 @@ bindkey '^[,' _history-complete-newer
 bindkey '^[/' _history-complete-older
 bindkey '^[~' _bash_complete-word
 
-autoload -Uz _yarn _tmuxinator _docker-compose _docker _poetry \
-            _bat _brew _brew_services _deno _fd \
-            _glow _hg _pipx _rg _sqlc \
-            _wezterm _darwin-rebuild _nix _nix-build _nix-channel \
+autoload -Uz _yarn _docker-compose _arduino-cli _docker _poetry \
+            _bat _darwin-rebuild _nix _nix-build _nix-channel \
             _nix-collect-garbage _nix-common-options _nix-copy-closure _nix-env _nix-hash \
             _nix-install-package _nix-instantiate _nix-prefetch-url _nix-push _nix-shell \
             _nix-store _nixops _nixos-build-vms _nixos-container _nixos-generate-config \
-            _nixos-install _nixos-option _nixos-rebuild _nixos-version _SUSEconfig \
+            _nixos-install _nixos-option _nixos-rebuild _nixos-version _pipx \
+            _rg _texdoc _uv _wezterm _SUSEconfig \
             __arguments _a2ps _a2utils _aap _abcde \
             _absolute_command_paths _ack _acpi _acpitool _acroread \
             _adb _add-zle-hook-widget _add-zsh-hook _alias _aliases \
@@ -2107,7 +2105,7 @@ autoload -Uz _yarn _tmuxinator _docker-compose _docker _poetry \
             _zip _zle _zlogin _zmodload _zmv \
             _zoneadm _zones _zparseopts _zpty _zsh \
             _zsh-mime-handler _zsocket _zstyle _ztodo _zypper \
-            _nix _SUSEconfig __arguments _a2ps _a2utils \
+            _mutt-wizard.zsh _SUSEconfig __arguments _a2ps _a2utils \
             _aap _abcde _absolute_command_paths _ack _acpi \
             _acpitool _acroread _adb _add-zle-hook-widget _add-zsh-hook \
             _alias _aliases _all_labels _all_matches _alsa-utils \
@@ -2300,7 +2298,8 @@ autoload -Uz _yarn _tmuxinator _docker-compose _docker _poetry \
             _zftp _zip _zle _zlogin _zmodload \
             _zmv _zoneadm _zones _zparseopts _zpty \
             _zsh _zsh-mime-handler _zsocket _zstyle _ztodo \
-            _zypper _docker _kubectl _alacritty
+            _zypper _docker _kubectl _orb _orbctl \
+            _fed-cli _fed-cli
 autoload -Uz +X _call_program
 
 typeset -gUa _comp_assocs

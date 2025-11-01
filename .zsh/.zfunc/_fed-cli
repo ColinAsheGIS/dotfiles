@@ -1,0 +1,7 @@
+#compdef fed-cli
+
+_fed_cli_completion() {
+  eval $(env _TYPER_COMPLETE_ARGS="${words[1,$CURRENT]}" _FED_CLI_COMPLETE=complete_zsh fed-cli)
+}
+
+compdef _fed_cli_completion fed-cli
