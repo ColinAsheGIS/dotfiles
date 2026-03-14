@@ -24,6 +24,7 @@ plugins+=colored-man-pages
 plugins+=arduino-cli
 plugins+=direnv
 plugins+=nvm
+plugins+=gh
 
 zstyle ':omz:plugins:docker' legacy-completion yes
 
