@@ -165,3 +165,4 @@ zstyle ':completion:*' menu select
 export PATH="$HOME/.elan/bin:$PATH"
 export PATH="$HOME/.elan/env:$PATH"
 export PATH="/opt/homebrew/opt/postgresql@16/bin:$PATH"
+export STARSHIP_CONFIG=~/.config/starship/starship.toml
