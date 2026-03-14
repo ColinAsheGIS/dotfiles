@@ -40,7 +40,8 @@ source $ZSH/oh-my-zsh.sh
 export PATH="/Users/colin/go/bin:$PATH"
 
 # nightly vim now sorry
-export PATH="/Users/colin/nvim_nightly/nvim-macos-arm64/bin:$PATH"
+# export PATH="/Users/colin/nvim_nightly/nvim-macos-arm64/bin:$PATH"
+export PATH="/Users/colin/nvim_stable/bin:$PATH"
 
 # Never vim sorry
 alias vim=nvim
@@ -50,12 +51,12 @@ alias vim=nvim
 # export ASAN_SYMBOLIZER_PATH="/opt/homebrew/opt/llvm/bin/llvm-symbolizer"
 
 # fpath+=${ZDOTDIR:-~}/.zsh_functions
-fpath+=~/.zfunc
+fpath+=~/.zsh/.zfunc
 
 # Haskell said so
 
 # Alacritty won't match tmux when this isn't set?
-export TERM='xterm-256color'
+# export TERM='xterm-256color'
 
 # fzf nonsense
 # source ~/.config/fzf/fzf_config.sh
@@ -161,3 +162,5 @@ zstyle ':completion:*' menu select
 # END opam configuration
 
 export PATH="$HOME/.elan/bin:$PATH"
+export PATH="$HOME/.elan/env:$PATH"
+export PATH="/opt/homebrew/opt/postgresql@16/bin:$PATH"
