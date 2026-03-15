@@ -1,3 +1,0 @@
-# ZSH Config
-
-Spam mainly

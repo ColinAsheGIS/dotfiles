@@ -1,7 +1,0 @@
-#compdef python -m scripts.create_test_dbs
-
-_python_mscriptscreate_test_dbs_completion() {
-  eval $(env _TYPER_COMPLETE_ARGS="${words[1,$CURRENT]}" _PYTHON _M SCRIPTS.CREATE_TEST_DBS_COMPLETE=complete_zsh python -m scripts.create_test_dbs)
-}
-
-compdef _python_mscriptscreate_test_dbs_completion python -m scripts.create_test_dbs
