@@ -22,7 +22,7 @@ plugins+=poetry
 plugins+=yarn
 plugins+=colored-man-pages
 plugins+=arduino-cli
-plugins+=direnv
+# plugins+=direnv
 plugins+=nvm
 plugins+=gh
 
@@ -125,10 +125,10 @@ alias get_idf='. $HOME/esp/esp-idf/export.sh'
 
 
 # Begin: PlatformIO Core completion support
-eval "$(_PIO_COMPLETE=zsh_source pio)"
+# eval "$(_PIO_COMPLETE=zsh_source pio)"
 # End: PlatformIO Core completion support
 
-eval "$(direnv hook zsh)"
+# eval "$(direnv hook zsh)"
 
 export NVM_DIR="$HOME/nvm"
 # [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"  # This loads nvm
