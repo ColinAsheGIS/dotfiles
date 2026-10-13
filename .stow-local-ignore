@@ -1,9 +1,10 @@
 # Ignore git dir
-.git
+\.git
+\.gitmodules
+\.gitignore
 # Ignore this file
-.stow-local-ignore
-# Ignore install scripts for now
-install.sh
-ubuntu_install.sh
-# Ignore readme
-README.md
+\.stow-local-ignore
+# Repo-only files
+install\.sh
+README\.md
+Brewfile

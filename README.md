@@ -1,50 +1,16 @@
-# Install process
+# dotfiles
 
-# Stow stuff
+macOS config, linked into `~` with GNU stow (`~/.config -> dotfiles/.config`).
 
+## Setup
+
+```sh
+git clone --recursive git@github.com:ColinAsheGIS/dotfiles.git ~/dotfiles
+cd ~/dotfiles && ./install.sh
 ```
-mkdir ~/.config
-cd ~/dotfiles
-stow .
-```
 
-## Prereqs
+## Layout
 
-| Install arch + basic packages (base-devel, vim, grub)
-| Now you're in home dir as regular user
-
-## Step 1
-| Replace bash with zshell
-
-install zshell
-
-`sudo pacman -S zsh`
-
-`zsh`
-
-Change current users shell to zsh
-
-`chsh -s $(which zsh)`
-
-Choosing to run with empty .zshrc file because omz is gonna handle all that nonsense
-
-download git
-
-`sudo pacman -S git`
-
-download & install omz
-
-`sh -c "$(curl -fsSl https://raw.githubusercontent.com/ohmyzsh/ohmyzsh/master/tools/install.sh"`
-
-download i3 & xorg
-
-`sudo pacman -S i3`
-`sudo pacman -S xorg`
-`sudo pacman -S alacritty`
-`echo "bindsym $mod+Return exec alacritty" >> ~/.config/i3/config`
-
-copy xinitrc and set to i3
-
-
-
-
+- Each app config with its own repo (`.config/nvim`, `tmux`, `wezterm`, `nix`, …, and `.zsh`) is a git submodule. Commit inside it, then commit the pointer here.
+- Packages: CLI tools in `.config/nix/packages.nix` (`sudo darwin-rebuild switch --flake ~/dotfiles/.config/nix#colin`); GUI apps and mac-only tools in `Brewfile` (`brew bundle`).
+- `.config/reload_ui.sh` reloads AeroSpace and SketchyBar.

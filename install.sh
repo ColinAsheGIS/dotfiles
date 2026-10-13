@@ -1,20 +1,27 @@
 #!/usr/bin/env bash
+# Bootstrap a new Mac from this repo. Run from ~/dotfiles.
+set -euo pipefail
 
-# Install nix
-# Get access to git without popups and nonsense
-xcode-select -p
-if [[ $? != 0 ]]; then
-	echo "execute 'xcode-select --install' first, then re-run install.sh."
+if ! xcode-select -p >/dev/null 2>&1; then
+	echo "Run 'xcode-select --install' first, then re-run install.sh."
 	exit 1
 fi
 
-echo xcode-select --install | sh
+cd ~/dotfiles
+git submodule update --init --recursive
 
-curl -L https://nixos.org/nix/install | sh
+# Homebrew packages (GUI apps, casks, mac-only tools)
+command -v brew >/dev/null || /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+brew bundle --file ~/dotfiles/Brewfile
 
-# initialize nix-darwin using the local hostname as config name
-sed -i '' "s/colinsmbp/$(scutil --get LocalHostName)/g" ~/dotfiles/.config/flake.nix
+# Nix + nix-darwin (CLI tools in .config/nix/packages.nix)
+command -v nix >/dev/null || curl -L https://nixos.org/nix/install | sh
+if command -v darwin-rebuild >/dev/null; then
+	sudo darwin-rebuild switch --flake ~/dotfiles/.config/nix#colin
+else
+	sudo nix run nix-darwin --extra-experimental-features "nix-command flakes" -- switch --flake ~/dotfiles/.config/nix#colin
+fi
 
-# install nix-darwin
-nix run nix-darwin --extra-experimental-features "nix-command flakes" -- switch --flake ~/dotfiles/.config/nix
-darwin-rebuild switch --flake ~/dotfiles/.config/nix
+# Symlink ~/.config, ~/.zsh, ~/.zshenv, ~/.fonts
+brew list stow >/dev/null 2>&1 || brew install stow
+stow .

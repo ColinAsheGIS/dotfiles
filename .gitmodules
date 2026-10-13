@@ -4,3 +4,24 @@
 [submodule ".zsh"]
 	path = .zsh
 	url = git@github.com:ColinAsheGIS/.zsh.git
+[submodule ".config/wezterm"]
+	path = .config/wezterm
+	url = git@github.com:ColinAsheGIS/wezterm.git
+[submodule ".config/aerospace"]
+	path = .config/aerospace
+	url = git@github.com:ColinAsheGIS/aerospace.git
+[submodule ".config/direnv"]
+	path = .config/direnv
+	url = git@github.com:ColinAsheGIS/direnv.git
+[submodule ".config/sketchybar"]
+	path = .config/sketchybar
+	url = git@github.com:ColinAsheGIS/sketchybar.git
+[submodule ".config/spotify-player"]
+	path = .config/spotify-player
+	url = git@github.com:ColinAsheGIS/spotify-player.git
+[submodule ".config/tmux"]
+	path = .config/tmux
+	url = git@github.com:ColinAsheGIS/tmux.git
+[submodule ".config/yazi"]
+	path = .config/yazi
+	url = git@github.com:ColinAsheGIS/yazi.git
