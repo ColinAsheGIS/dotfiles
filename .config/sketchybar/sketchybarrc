@@ -1,16 +1,19 @@
 ############## BAR ##############
-sketchybar --bar height=46 \
-      y_offset=6 \
-      blur_radius=10 \
-      position=left \
-      padding_left=4 \
-      padding_right=4 \
-      margin=6 \
-      corner_radius=12 \
-      color=0xDD1F2431 \
-      shadow=off \
-      border_width=1 \
-      border_color=0x881A1B26
+bar=(
+    height=46
+    y_offset=6
+    blur_radius=10
+    position=left
+    padding_left=4
+    padding_right=4
+    margin=6
+    corner_radius=12
+    color=0xDD1F2431
+    shadow=off
+    border_width=1
+    border_color=0x881A1B26
+)
+sketchybar --bar "${bar[@]}"
 
 ############## GLOBAL DEFAULTS ##############
 sketchybar --default updates=when_shown \
