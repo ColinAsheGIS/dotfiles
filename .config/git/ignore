@@ -1,1 +1,7 @@
 **/.claude/settings.local.json
+
+# Shell/REPL history files can contain secrets: never commit them
+*_history
+.zsh_sessions/
+.lesshst
+.viminfo
