@@ -25,3 +25,6 @@
 [submodule ".config/yazi"]
 	path = .config/yazi
 	url = git@github.com:ColinAsheGIS/yazi.git
+[submodule ".config/nvim"]
+	path = .config/nvim
+	url = git@github.com:ColinAsheGIS/nvim-config.git
